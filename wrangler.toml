@@ -1,0 +1,17 @@
+name = "3niaz-ir-dubb"
+main = "worker.ts"
+compatibility_date = "2024-09-26"
+compatibility_flags = ["nodejs_compat"]
+
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+
+# Cloudflare D1 Database binding
+# Database Name: 3niaz
+# Database ID: 3e39aa25-c1d3-4fbc-9e0e-d548e218eb7d
+[[d1_databases]]
+binding = "DB"
+database_name = "3niaz"
+database_id = "3e39aa25-c1d3-4fbc-9e0e-d548e218eb7d"
+migrations_dir = "migrations"

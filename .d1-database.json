@@ -1,0 +1,512 @@
+{
+  "users": [
+    {
+      "id": "usr_admin_kaviani",
+      "email": "kaviani@3niaz.ir",
+      "name": "Kaviani",
+      "role": "admin",
+      "status": "approved",
+      "createdAt": "2026-09-18T17:12:58.737Z",
+      "approvedMonths": 999,
+      "approvalDate": "2026-09-27T10:38:18.336Z",
+      "expiresAt": "2030-10-27T10:38:18.336Z"
+    },
+    {
+      "id": "usr_u8gb5g4mu77vvvr",
+      "email": "youtuber@example.com",
+      "name": "علی رضایی",
+      "role": "user",
+      "status": "approved",
+      "approvedMonths": 6,
+      "createdAt": "2026-09-18T17:13:08.391Z",
+      "approvalDate": "2026-09-18T17:13:12.493Z",
+      "expiresAt": "2027-03-18T17:13:12.493Z"
+    },
+    {
+      "id": "usr_wrx46zlmu852lcr",
+      "email": "testuser@example.com",
+      "name": "تستر",
+      "role": "user",
+      "status": "expired",
+      "approvedMonths": 0,
+      "createdAt": "2026-09-19T08:42:08.667Z",
+      "expiresAt": "2026-09-21T08:42:08.667Z"
+    },
+    {
+      "id": "usr_ir2n9bqmutoanbc",
+      "email": "test.creator@gmail.com",
+      "name": "Test Creator",
+      "authProvider": "google",
+      "role": "user",
+      "status": "expired",
+      "approvedMonths": 0,
+      "createdAt": "2026-10-04T10:23:26.856Z",
+      "expiresAt": "2026-10-06T10:23:26.856Z"
+    },
+    {
+      "id": "usr_cff5ek6muwn5zb3",
+      "email": "test@gmail.com",
+      "name": "Test User",
+      "authProvider": "google",
+      "role": "user",
+      "status": "expired",
+      "approvedMonths": 0,
+      "createdAt": "2026-10-06T12:15:08.031Z",
+      "expiresAt": "2026-10-08T12:15:08.031Z"
+    },
+    {
+      "id": "usr_3fgm8lzmuwqpd7i",
+      "email": "test_oauth_user@gmail.com",
+      "name": "Test OAuth User",
+      "authProvider": "google",
+      "role": "user",
+      "status": "expired",
+      "approvedMonths": 0,
+      "createdAt": "2026-10-06T13:54:11.358Z",
+      "expiresAt": "2026-10-08T13:54:11.358Z"
+    },
+    {
+      "id": "usr_3niaz_owner_google",
+      "email": "3niaz.ir@gmail.com",
+      "name": "مدیر دوبله یوتیوب (3niaz)",
+      "authProvider": "google",
+      "role": "user",
+      "status": "approved",
+      "approvedMonths": 12,
+      "approvalDate": "2026-10-07T02:00:00.000Z",
+      "expiresAt": "2027-10-07T02:00:00.000Z",
+      "createdAt": "2026-10-07T02:00:00.000Z"
+    },
+    {
+      "id": "guest_mz9hfeemv6l4iv7",
+      "email": "guest_mz9hfeemv6l4iv7@user.local",
+      "name": "User",
+      "role": "user",
+      "status": "expired",
+      "authProvider": "email",
+      "approvedMonths": 0,
+      "approvalDate": "2026-10-13T11:15:42.596Z",
+      "expiresAt": "2026-10-15T11:15:42.596Z",
+      "createdAt": "2026-10-13T11:15:42.596Z"
+    },
+    {
+      "id": "usr_im5ngnomv6qs8c8",
+      "email": "guest_a3ub0zomv6qs7gx@user.local",
+      "name": "guest_a3ub0zomv6qs7gx",
+      "authProvider": "google",
+      "role": "user",
+      "status": "expired",
+      "approvedMonths": 0,
+      "approvalDate": "2026-10-13T13:54:06.776Z",
+      "expiresAt": "2026-10-15T13:54:06.776Z",
+      "createdAt": "2026-10-13T13:54:06.776Z"
+    },
+    {
+      "id": "guest_a3ub0zomv6qs7gx",
+      "email": "guest_a3ub0zomv6qs7gx@user.local",
+      "name": "User",
+      "role": "user",
+      "status": "expired",
+      "authProvider": "email",
+      "approvedMonths": 0,
+      "approvalDate": "2026-10-13T13:54:06.777Z",
+      "expiresAt": "2026-10-15T13:54:06.777Z",
+      "createdAt": "2026-10-13T13:54:06.777Z"
+    },
+    {
+      "id": "usr_sorena_primary",
+      "email": "sorena1company@gmail.com",
+      "name": "Sorena",
+      "role": "admin",
+      "status": "approved",
+      "authProvider": "google",
+      "approvedMonths": 999,
+      "approvalDate": "2026-10-13T00:00:00.000Z",
+      "expiresAt": "2030-10-13T00:00:00.000Z",
+      "createdAt": "2026-10-13T00:00:00.000Z"
+    },
+    {
+      "id": "usr_m9ro5xzmvnx10h5",
+      "email": "guest_mvnx10h4@user.local",
+      "name": "کاربر مهمان",
+      "authProvider": "email",
+      "role": "user",
+      "status": "approved",
+      "approvedMonths": 0,
+      "approvalDate": "2026-10-25T14:20:59.177Z",
+      "expiresAt": "2026-10-27T14:20:59.177Z",
+      "createdAt": "2026-10-25T14:20:59.177Z"
+    },
+    {
+      "id": "usr_jmvgqonmvo921ub",
+      "email": "guest_mvo921ub@user.local",
+      "name": "کاربر مهمان",
+      "authProvider": "email",
+      "role": "user",
+      "status": "approved",
+      "approvedMonths": 0,
+      "approvalDate": "2026-10-25T19:57:42.995Z",
+      "expiresAt": "2026-10-27T19:57:42.995Z",
+      "createdAt": "2026-10-25T19:57:42.995Z"
+    },
+    {
+      "id": "usr_j1ii5nfmvp9srn8",
+      "email": "guest_mvp9srn7@user.local",
+      "name": "کاربر مهمان",
+      "authProvider": "email",
+      "role": "user",
+      "status": "approved",
+      "approvedMonths": 0,
+      "approvalDate": "2026-10-26T13:06:15.668Z",
+      "expiresAt": "2026-10-28T13:06:15.668Z",
+      "createdAt": "2026-10-26T13:06:15.668Z"
+    }
+  ],
+  "apiKeys": [
+    {
+      "id": "key_v8dg9jj",
+      "userId": "usr_admin_arash",
+      "slot": 1,
+      "name": "",
+      "key": "",
+      "role": "extract_translate",
+      "selectedModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-09-28T17:28:05.159Z"
+    },
+    {
+      "id": "key_eq2nb4c",
+      "userId": "usr_admin_arash",
+      "slot": 2,
+      "name": "",
+      "key": "",
+      "role": "extract_translate",
+      "selectedModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-09-28T17:28:05.159Z"
+    },
+    {
+      "id": "key_k2hmbs0",
+      "userId": "usr_admin_arash",
+      "slot": 3,
+      "name": "",
+      "key": "",
+      "role": "extract_translate",
+      "selectedModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-09-28T17:28:05.159Z"
+    },
+    {
+      "id": "key_m4mcjfb",
+      "userId": "usr_admin_arash",
+      "slot": 4,
+      "name": "",
+      "key": "",
+      "role": "tts",
+      "selectedModel": "gemini-3.8-flash-lite-tts",
+      "updatedAt": "2026-09-28T17:28:05.159Z"
+    },
+    {
+      "id": "key_pe4ciz6",
+      "userId": "usr_admin_arash",
+      "slot": 5,
+      "name": "",
+      "key": "",
+      "role": "tts",
+      "selectedModel": "gemini-3.8-flash-lite-tts",
+      "updatedAt": "2026-09-28T17:28:05.159Z"
+    },
+    {
+      "id": "key_mgaamxm",
+      "userId": "usr_admin_arash",
+      "slot": 6,
+      "name": "",
+      "key": "",
+      "role": "tts",
+      "selectedModel": "gemini-3.8-flash-lite-tts",
+      "updatedAt": "2026-09-28T17:28:05.159Z"
+    },
+    {
+      "id": "key_lrec2sp",
+      "userId": "guest_mz9hfeemv6l4iv7",
+      "slot": 1,
+      "name": "Key 1",
+      "key": "test_gemini_key_123",
+      "role": "extract_translate",
+      "selectedModel": "",
+      "updatedAt": "2026-10-13T11:15:42.596Z"
+    },
+    {
+      "id": "key_a5g754w",
+      "userId": "guest_a3ub0zomv6qs7gx",
+      "slot": 1,
+      "name": "",
+      "key": "AQ.Ab8RN6IAvWfUGu4NwjNttEhv5FCbjRjkD_qV1viA9X-7gDOF9g",
+      "role": "extract_translate",
+      "selectedModel": "gemini-3.8-flash",
+      "updatedAt": "2026-10-13T13:55:38.303Z"
+    },
+    {
+      "id": "key_5vl030v",
+      "userId": "guest_a3ub0zomv6qs7gx",
+      "slot": 2,
+      "name": "",
+      "key": "",
+      "role": "extract_translate",
+      "selectedModel": "gemini-3.8-flash",
+      "updatedAt": "2026-10-13T13:55:38.303Z"
+    },
+    {
+      "id": "key_xsqaer9",
+      "userId": "guest_a3ub0zomv6qs7gx",
+      "slot": 3,
+      "name": "",
+      "key": "",
+      "role": "extract_translate",
+      "selectedModel": "gemini-3.8-flash",
+      "updatedAt": "2026-10-13T13:55:38.303Z"
+    },
+    {
+      "id": "key_pm3cvos",
+      "userId": "guest_a3ub0zomv6qs7gx",
+      "slot": 4,
+      "name": "",
+      "key": "",
+      "role": "tts",
+      "selectedModel": "gemini-3.8-flash-lite-tts",
+      "updatedAt": "2026-10-13T13:55:38.303Z"
+    },
+    {
+      "id": "key_6qb49sw",
+      "userId": "guest_a3ub0zomv6qs7gx",
+      "slot": 5,
+      "name": "",
+      "key": "",
+      "role": "tts",
+      "selectedModel": "gemini-3.8-flash-lite-tts",
+      "updatedAt": "2026-10-13T13:55:38.303Z"
+    },
+    {
+      "id": "key_4poad1o",
+      "userId": "guest_a3ub0zomv6qs7gx",
+      "slot": 6,
+      "name": "",
+      "key": "",
+      "role": "tts",
+      "selectedModel": "gemini-3.8-flash-lite-tts",
+      "updatedAt": "2026-10-13T13:55:38.303Z"
+    },
+    {
+      "id": "key_tuiverh",
+      "userId": "usr_admin_kaviani",
+      "slot": 1,
+      "name": "",
+      "key": "AQ.Ab8RN6JgQPbwbaewGS7BFgOTtV6RJh24O62HFFgm9KVHPzKljg",
+      "role": "extract_translate",
+      "selectedModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-10-26T12:56:19.056Z"
+    },
+    {
+      "id": "key_8z5bh9p",
+      "userId": "usr_admin_kaviani",
+      "slot": 2,
+      "name": "",
+      "key": "AQ.Ab8RN6KvXj5b-nst6_TH06m9w9rafQBoYQ46LQiRmAKVuTCHjQ",
+      "role": "extract_translate",
+      "selectedModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-10-26T12:56:19.056Z"
+    },
+    {
+      "id": "key_zq28w2i",
+      "userId": "usr_admin_kaviani",
+      "slot": 3,
+      "name": "",
+      "key": "",
+      "role": "extract_translate",
+      "selectedModel": "gemini-3.1-flash-lite",
+      "updatedAt": "2026-10-26T12:56:19.056Z"
+    },
+    {
+      "id": "key_2qj6e4v",
+      "userId": "usr_admin_kaviani",
+      "slot": 4,
+      "name": "",
+      "key": "AQ.Ab8RN6JgQPbwbaewGS7BFgOTtV6RJh24O62HFFgm9KVHPzKljg",
+      "role": "tts",
+      "selectedModel": "gemini-3.8-flash-lite-tts",
+      "updatedAt": "2026-10-26T12:56:19.056Z"
+    },
+    {
+      "id": "key_9vg23ku",
+      "userId": "usr_admin_kaviani",
+      "slot": 5,
+      "name": "",
+      "key": "AQ.Ab8RN6KvXj5b-nst6_TH06m9w9rafQBoYQ46LQiRmAKVuTCHjQ",
+      "role": "tts",
+      "selectedModel": "gemini-3.8-flash-lite-tts",
+      "updatedAt": "2026-10-26T12:56:19.056Z"
+    },
+    {
+      "id": "key_mfnvxyb",
+      "userId": "usr_admin_kaviani",
+      "slot": 6,
+      "name": "",
+      "key": "",
+      "role": "tts",
+      "selectedModel": "gemini-3.8-flash-lite-tts",
+      "updatedAt": "2026-10-26T12:56:19.056Z"
+    }
+  ],
+  "translations": [],
+  "invoices": [
+    {
+      "id": "inv_jh8jvxemujoql3s",
+      "userId": "usr_admin_arash",
+      "userEmail": "arash@3niaz.ir",
+      "userName": "Arash",
+      "invoiceNumber": "INV-488728-971",
+      "amount": 200000,
+      "planName": "اشتراک ۱ ماهه",
+      "durationMonths": 1,
+      "status": "verified",
+      "trackingCode": "TRK-9847123",
+      "cardLastDigits": "",
+      "description": "",
+      "createdAt": "2026-09-27T10:38:08.728Z",
+      "paidAt": "2026-09-27T10:38:18.336Z"
+    }
+  ],
+  "blockedIps": [],
+  "securityLogs": [
+    {
+      "id": "sec_of03jv5mv6quvuw",
+      "type": "recaptcha_failed",
+      "ip": "216.247.106.98",
+      "details": "اعتبارسنجی کپچا ناموفق بود (کد خطا: browser-error)",
+      "createdAt": "2026-10-13T13:56:10.568Z"
+    },
+    {
+      "id": "sec_zn9os40mv6qulvs",
+      "type": "recaptcha_failed",
+      "ip": "216.247.106.98",
+      "details": "اعتبارسنجی کپچا ناموفق بود (کد خطا: browser-error)",
+      "createdAt": "2026-10-13T13:55:57.640Z"
+    },
+    {
+      "id": "sec_w2hwf4kmv6qtmjx",
+      "type": "recaptcha_failed",
+      "ip": "216.247.106.98",
+      "details": "اعتبارسنجی کپچا ناموفق بود (کد خطا: browser-error)",
+      "createdAt": "2026-10-13T13:55:11.853Z"
+    },
+    {
+      "id": "sec_909vfrcmuzbvjz9",
+      "type": "recaptcha_failed",
+      "ip": "127.0.0.1",
+      "details": "درخواست بدون توکن کپچا ارسال شد (Action: signup)",
+      "createdAt": "2026-10-08T09:22:24.357Z"
+    },
+    {
+      "id": "sec_ya6wzqamuxx86t0",
+      "type": "admin_login_failed",
+      "ip": "127.0.0.1",
+      "details": "تلاش ناموفق برای ورود به عنوان مدیر با شناسه: Kaviani",
+      "createdAt": "2026-10-07T09:44:33.396Z"
+    },
+    {
+      "id": "sec_mlcjtetmuxx7sbb",
+      "type": "admin_login_success",
+      "ip": "127.0.0.1",
+      "details": "ورود موفق مدیر سیستم (kaviani@3niaz.ir) - کپچا تأیید شد (Score: 0.95)",
+      "createdAt": "2026-10-07T09:44:14.615Z"
+    },
+    {
+      "id": "sec_vw93iajmuxx6i87",
+      "type": "recaptcha_failed",
+      "ip": "127.0.0.1",
+      "details": "درخواست بدون توکن کپچا ارسال شد (Action: admin_login)",
+      "createdAt": "2026-10-07T09:43:14.887Z"
+    },
+    {
+      "id": "sec_g759u7omuxwta32",
+      "type": "admin_login_failed",
+      "ip": "216.247.106.26",
+      "details": "تلاش ناموفق برای ورود مدیر با کلمه عبور اشتباه",
+      "createdAt": "2026-10-07T09:32:57.806Z"
+    },
+    {
+      "id": "sec_008ttw7muxvrji7",
+      "type": "google_login_success",
+      "ip": "127.0.0.1",
+      "details": "ورود موفق سریع با حساب گوگل (3niaz.ir@gmail.com)",
+      "createdAt": "2026-10-07T09:03:37.087Z"
+    },
+    {
+      "id": "sec_h99zse1muwqpd7j",
+      "type": "google_login_success",
+      "ip": "127.0.0.1",
+      "details": "ثبت‌نام سریع با حساب رسمی گوگل (test_oauth_user@gmail.com) - نام: Test OAuth User",
+      "createdAt": "2026-10-06T13:54:11.359Z"
+    },
+    {
+      "id": "sec_lxo16vmmuwn5zb3",
+      "type": "google_login_success",
+      "ip": "127.0.0.1",
+      "details": "ثبت‌نام سریع با حساب رسمی گوگل (test@gmail.com) - نام: Test User",
+      "createdAt": "2026-10-06T12:15:08.031Z"
+    },
+    {
+      "id": "sec_j6v9xlamutoanbc",
+      "type": "google_login_success",
+      "ip": "127.0.0.1",
+      "details": "ثبت‌نام سریع با حساب رسمی گوگل (test.creator@gmail.com) - نام: Test Creator",
+      "createdAt": "2026-10-04T10:23:26.856Z"
+    },
+    {
+      "id": "sec_78tg3jdmuljn6ai",
+      "type": "recaptcha_failed",
+      "ip": "127.0.0.1",
+      "details": "درخواست بدون توکن کپچا ارسال شد (Action: signup)",
+      "createdAt": "2026-09-28T17:51:03.834Z"
+    },
+    {
+      "id": "sec_ypp0477muljn0by",
+      "type": "recaptcha_success",
+      "ip": "127.0.0.1",
+      "details": "ثبت‌نام کاربر جدید با اعتبارسنجی موفق کپچای گوگل (test_security_user@3niaz.ir) - Score: 0.95",
+      "createdAt": "2026-09-28T17:50:56.110Z"
+    },
+    {
+      "id": "sec_gfepa3dmuljmsm9",
+      "type": "honeypot_trap",
+      "ip": "127.0.0.1",
+      "details": "فیلد هانی‌پات توسط ربات پر شد: http://malicious.com",
+      "createdAt": "2026-09-28T17:50:46.113Z"
+    },
+    {
+      "id": "sec_fst21z9mujoqsip",
+      "type": "user_approved",
+      "ip": "127.0.0.1",
+      "details": "تایید فاکتور و تمدید اشتراک کاربر (arash@3niaz.ir) به مدت 1 ماه توسط مدیر",
+      "createdAt": "2026-09-27T10:38:18.337Z"
+    },
+    {
+      "id": "sec_x6e16vrmujoql48",
+      "type": "user_approved",
+      "ip": "127.0.0.1",
+      "details": "ثبت فاکتور پرداخت جدید توسط کاربر (arash@3niaz.ir) به مبلغ ۲۰۰٬۰۰۰ تومان",
+      "createdAt": "2026-09-27T10:38:08.744Z"
+    },
+    {
+      "id": "sec_q6ub66cmujof8cj",
+      "type": "admin_login_success",
+      "ip": "64.40.156.28",
+      "details": "ورود موفق مدیر سیستم (arash@3niaz.ir)",
+      "createdAt": "2026-09-27T10:29:18.979Z"
+    },
+    {
+      "id": "sec_1ud5cbrmujoez1d",
+      "type": "admin_login_failed",
+      "ip": "64.40.156.28",
+      "details": "تلاش ناموفق برای ورود مدیر با کلمه عبور اشتباه",
+      "createdAt": "2026-09-27T10:29:06.913Z"
+    }
+  ]
+}

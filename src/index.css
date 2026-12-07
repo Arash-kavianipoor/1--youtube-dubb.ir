@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100;200;300;400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Vazirmatn', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+* {
+  font-family: 'Vazirmatn', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+  font-family: 'Vazirmatn', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  direction: rtl;
+  background-color: #0c0d10;
+  color: #e6e8ec;
+}
+
+/* Custom dark scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #101217;
+}
+::-webkit-scrollbar-thumb {
+  background: #242834;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #353a4c;
+}
+
+/* BorderBeam Animation */
+@keyframes border-beam-dash {
+  0% {
+    stroke-dashoffset: 0;
+  }
+  100% {
+    stroke-dashoffset: -100;
+  }
+}
+
+@keyframes border-beam-offset {
+  0% {
+    offset-distance: 0%;
+  }
+  100% {
+    offset-distance: 100%;
+  }
+}
+
+/* Global Tooltip Styles ensuring z-index 999 and unclipped boundary visibility */
+[role="tooltip"],
+.tooltip,
+.tooltip-popover,
+[data-tooltip-content] {
+  z-index: 999 !important;
+  position: fixed !important;
+  max-width: 20rem;
+  overflow: visible !important;
+}

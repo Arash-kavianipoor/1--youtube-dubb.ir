@@ -1,0 +1,64 @@
+{
+  "language": "de",
+  "languageName": "German (Deutsch)",
+  "locale": "de-DE",
+  "description": "Offizielle KI-Sprecher-Stichproben auf Deutsch",
+  "totalSamples": 5,
+  "samples": [
+    {
+      "voice": "Kore",
+      "gender": "Female",
+      "persianName": "کوره",
+      "fileName": "kore.mp3",
+      "filePath": "/voices/de/kore.mp3",
+      "fileSize": 123309,
+      "quote": "Hallo! Ich bin Kore. Eine warme und ausdrucksstarke Stimme für Ihre Erzählungen und Podcasts.",
+      "status": "generated",
+      "createdAt": "2026-09-24T22:53:02.623Z"
+    },
+    {
+      "voice": "Puck",
+      "gender": "Male",
+      "persianName": "پاک",
+      "fileName": "puck.mp3",
+      "filePath": "/voices/de/puck.mp3",
+      "fileSize": 113709,
+      "quote": "Hallo! Ich bin Puck. Eine dynamische, junge und lebendige Stimme für Ihre Videos und Tutorials.",
+      "status": "generated",
+      "createdAt": "2026-09-24T22:53:07.767Z"
+    },
+    {
+      "voice": "Charon",
+      "gender": "Male",
+      "persianName": "شارون",
+      "fileName": "charon.mp3",
+      "filePath": "/voices/de/charon.mp3",
+      "fileSize": 35649,
+      "quote": "Guten Tag. Ich bin Charon. Eine tiefe, sonore und ausdrucksvolle Stimme für Berichte und Dokumentationen.",
+      "status": "generated",
+      "createdAt": "2026-09-24T22:53:09.179Z"
+    },
+    {
+      "voice": "Fenrir",
+      "gender": "Male",
+      "persianName": "فنریر",
+      "fileName": "fenrir.mp3",
+      "filePath": "/voices/de/fenrir.mp3",
+      "fileSize": 123309,
+      "quote": "Guten Tag. Ich bin Fenrir. Eine souveräne, kraftvolle und professionelle Stimme für Unternehmenspräsentationen.",
+      "status": "generated",
+      "createdAt": "2026-09-24T22:53:13.696Z"
+    },
+    {
+      "voice": "Zephyr",
+      "gender": "Neutral",
+      "persianName": "زفیر",
+      "fileName": "zephyr.mp3",
+      "filePath": "/voices/de/zephyr.mp3",
+      "fileSize": 33357,
+      "quote": "Willkommen. Ich bin Zephyr. Eine ruhige, harmonische und klare Stimme für ein angenehmes Hörerlebnis.",
+      "status": "generated",
+      "createdAt": "2026-09-24T22:53:14.934Z"
+    }
+  ]
+}

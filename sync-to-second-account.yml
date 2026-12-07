@@ -1,0 +1,23 @@
+name: Sync to Second GitHub Account
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Push changes to destination
+        env:
+          DEST_REPO_TOKEN: ${{ secrets.DEST_REPO_TOKEN }}
+        run: |
+          git remote add destination https://x-access-token:${DEST_REPO_TOKEN}@github.com/3niazir-lab/3niaz.iracc2.git
+          git push destination main

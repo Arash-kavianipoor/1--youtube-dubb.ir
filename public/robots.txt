@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+Allow: /guide
+Allow: /dubbing
+Allow: /dashboard
+Allow: /history
+Disallow: /admin
+Disallow: /api/
+
+# Host
+Host: https://youtube-dubb.ir
+
+# Sitemap
+Sitemap: https://youtube-dubb.ir/sitemap.xml

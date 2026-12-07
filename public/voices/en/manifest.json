@@ -1,0 +1,79 @@
+{
+  "language": "en",
+  "languageName": "English",
+  "locale": "en-US",
+  "description": "Official AI voice introduction samples in English",
+  "totalSamples": 5,
+  "samples": [
+    {
+      "voice": "Kore",
+      "persianName": "کوره",
+      "gender": "Female",
+      "accent": "زنانه • صمیمی و رسا",
+      "fileName": "kore.mp3",
+      "filePath": "/voices/en/kore.mp3",
+      "fileSize": 134829,
+      "quote": "Hello! I am Kore, an expressive voice with a warm and friendly tone, ideal for your podcasts and storytelling.",
+      "status": "active",
+      "language": "en",
+      "locale": "en-US",
+      "updatedAt": "2026-09-24T23:13:23.400Z"
+    },
+    {
+      "voice": "Puck",
+      "persianName": "پاک",
+      "gender": "Male",
+      "accent": "مردانه • پرانرژی و جوان",
+      "fileName": "puck.mp3",
+      "filePath": "/voices/en/puck.mp3",
+      "fileSize": 125613,
+      "quote": "Hey there! I am Puck, an energetic and enthusiastic narrator ready to make your videos and tutorials dynamic!",
+      "status": "active",
+      "language": "en",
+      "locale": "en-US",
+      "updatedAt": "2026-09-24T23:13:28.858Z"
+    },
+    {
+      "voice": "Charon",
+      "persianName": "شارون",
+      "gender": "Male",
+      "accent": "مردانه • بم و فاخر",
+      "fileName": "charon.mp3",
+      "filePath": "/voices/en/charon.mp3",
+      "fileSize": 178989,
+      "quote": "Greetings. I am Charon, a deep and resonant voice crafted for formal broadcasts, news, and cinematic narration.",
+      "status": "active",
+      "language": "en",
+      "locale": "en-US",
+      "updatedAt": "2026-09-24T23:13:36.124Z"
+    },
+    {
+      "voice": "Fenrir",
+      "persianName": "فنریر",
+      "gender": "Male",
+      "accent": "مردانه • مقتدر و محکم",
+      "fileName": "fenrir.mp3",
+      "filePath": "/voices/en/fenrir.mp3",
+      "fileSize": 155949,
+      "quote": "Hello. I am Fenrir, a commanding and authoritative voice engineered for executive presentations and corporate videos.",
+      "status": "active",
+      "language": "en",
+      "locale": "en-US",
+      "updatedAt": "2026-09-24T23:13:41.835Z"
+    },
+    {
+      "voice": "Zephyr",
+      "persianName": "زفیر",
+      "gender": "Neutral",
+      "accent": "خنثی • متعادل و نرم",
+      "fileName": "zephyr.mp3",
+      "filePath": "/voices/en/zephyr.mp3",
+      "fileSize": 167853,
+      "quote": "Hello and welcome. I am Zephyr, a gentle and balanced voice bringing focus, tranquility, and clarity to your videos.",
+      "status": "active",
+      "language": "en",
+      "locale": "en-US",
+      "updatedAt": "2026-09-24T23:13:48.748Z"
+    }
+  ]
+}

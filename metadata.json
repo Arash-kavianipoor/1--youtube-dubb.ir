@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Remix  youtube-dubb.ir",
+  "description": "دوبله هوشمند صدا ها به 19 زبان",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
